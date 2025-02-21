@@ -1,0 +1,1 @@
+Spawner Control is a mod in which you can edit the parameters of the Monster Spawner block, such a restrictions, limits, delay, xp drop, item drop, range for players, range for mobs, etc.
