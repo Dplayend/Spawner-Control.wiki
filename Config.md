@@ -142,7 +142,7 @@ The lootDropChance is the chance of whether an item will appear when you break t
 ]
 ```
 
-The lootDropList works similar to the dropXpValueAdd 1 and 2, but in this case the item when drop will spawn 1 between the limit, for example the redstone, in that case between 1 to 4 redstone dust will drop. Here i show the example: 
+The lootDropList works similar to the dropXpValueAdd 1 and 2, but in this case the item when drop will spawn 1 between the limit, for example the redstone `"minecraft:redstone=4"`, in that case between 1 to 4 redstone dust will drop. Here i show the example:
 
 https://github.com/user-attachments/assets/17bd0606-4f6e-4b6b-979a-ed9c4281b8e0
 
