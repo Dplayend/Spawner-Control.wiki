@@ -105,6 +105,13 @@ Here you can change the MIN and the MAX ticks the spawner block makes a wave, in
 
 The playerRange will determine how close the player is to the spawner block for an entity to appear. In this case, more than 16 blocks near the spawner block will generate the entity wave.
 
+## maxNearbyEntities
+```json
+"maxNearbyEntities": 6
+```
+
+The maxNearbyEntities is the maximum number of entities that must exist around the block for a wave to appear. in this case if the spawner block have over 6 entities above it, this will not generate another entity wave.
+
 ## lootDropType
 ```json
 "lootDropType": "ROLL"
